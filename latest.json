@@ -1,0 +1,6 @@
+{
+  "id": "nvidia-ai-chatbot",
+  "version": "1.0.7",
+  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=1006a5bc7cf7c6a1ad5db1900bf6fc56dfcc2a4c754b2bcc0d22be7f3992abaa",
+  "notes": "WhatsApp .checkupdate and .update commands, .off/.on per-chat, .add live rules, .learned/.forget, .aioff/.aion, .help"
+}
