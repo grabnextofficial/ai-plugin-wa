@@ -1,5 +1,5 @@
 {
-  "version": "1.0.14",
-  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=6d80d381277f045bf78d7ac0b0389e3845c52c31568e8227f5ee8272588e179e",
-  "notes": "Uses reasoning_effort=low for faster NVIDIA glm-5.3-flash/kimi-k3.1-pro vision fallback, plus fast free Groq (gsk_) / OpenRouter (openrouter/free) backup support."
+  "version": "1.0.15",
+  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=58a57f4a9300ae375087fb6e3a6fb519142cb9533cb7f6e21b7929a290f9dcc6",
+  "notes": "Added .setvisionkey / .clearvisionkey Admin Group commands and Backup Vision diagnostic status in .status so Groq/OpenRouter/Gemini image keys always save and show cleanly."
 }
