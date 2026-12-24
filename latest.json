@@ -1,5 +1,5 @@
 {
-  "version": "1.0.15",
-  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=58a57f4a9300ae375087fb6e3a6fb519142cb9533cb7f6e21b7929a290f9dcc6",
-  "notes": "Added .setvisionkey / .clearvisionkey Admin Group commands and Backup Vision diagnostic status in .status so Groq/OpenRouter/Gemini image keys always save and show cleanly."
+  "version": "1.0.16",
+  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=a903f0cb52e321fba7f798c8c36779510b1b86578f468485ac87b7c119814b7c",
+  "notes": "Updated Groq vision model to qwen/qwen3.8-27b and meta-models/muse-spark-open with automatic /openai/v1/models discovery fallback."
 }
