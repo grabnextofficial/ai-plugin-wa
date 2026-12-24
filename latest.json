@@ -1,5 +1,5 @@
 {
-  "version": "1.0.16",
-  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=a903f0cb52e321fba7f798c8c36779510b1b86578f468485ac87b7c119814b7c",
-  "notes": "Updated Groq vision model to qwen/qwen3.8-27b and meta-models/muse-spark-open with automatic /openai/v1/models discovery fallback."
+  "version": "1.0.17",
+  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=5726998c91207cd26f4e3b4d59ea2e9b97474163df9bfc8f742452890efddf03",
+  "notes": "Fixes Groq HTTP 429 'Request too large' (8K TPM) by sending only a compact ~2,500-token image extraction prompt to Groq qwen3.8-27b, then passing extracted details to NVIDIA with full prompt & history."
 }
