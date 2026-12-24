@@ -1,5 +1,5 @@
 {
-  "version": "1.0.11",
-  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=d6c2cb21133010d6cf3118c3ed7cdb7a868e70e69a00409a9e502b2f1d39d8bc",
-  "notes": "Added optional Backup Vision API Key (free Google Gemini / Groq / OpenRouter) to bypass NVIDIA 503 content safety screening errors on screenshots, plus safe text fallback when vision is down."
+  "version": "1.0.12",
+  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=68fb372fb5b799a2a8d3e8f3a0d7670abad2ae616db802b4aaaecacdaa3daf23",
+  "notes": "Works without Gemini API! Uses NVIDIA OCR (nemoretriever-ocr / paddleocr) with your existing NVIDIA key when NVIDIA chat vision returns 503, plus ignores masked/invalid backup keys."
 }
