@@ -1,6 +1,5 @@
 {
-  "id": "nvidia-ai-chatbot",
-  "version": "1.0.9",
-  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=e5340381dee04cd92be1f920e092ff50b06f93bf18b9878d1a17d090d0369684",
-  "notes": "Fixed vision screenshot fallback + caption + 55s timeout, LastImage diagnostic in .status, and 1-time refund handover + auto-pause"
+  "version": "1.0.10",
+  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=2606d171f070914e539dd1899d80910101621489da6c64f602f6d66a687ef47f",
+  "notes": "Replaced unavailable gemma-3-12b-it fallback with live NVIDIA vision fallback chain (qwen4-35b-a3b, nemotron-3-nano-omni-30b-a3b-reasoning, cosmos-reason2-8b) and full primary+fallback error diagnostics."
 }
