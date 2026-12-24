@@ -1,5 +1,5 @@
 {
-  "version": "1.0.13",
-  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=8313e2d7cf707aa760c883f9cbe296f39dd88f2ac6f427829b7872dd6ef439ca",
-  "notes": "Removed separate WhatsApp support number from handoff replies; now sends clean in-chat agent handoff in user's language (plus NVIDIA OCR support without Gemini)."
+  "version": "1.0.14",
+  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=6d80d381277f045bf78d7ac0b0389e3845c52c31568e8227f5ee8272588e179e",
+  "notes": "Uses reasoning_effort=low for faster NVIDIA glm-5.3-flash/kimi-k3.1-pro vision fallback, plus fast free Groq (gsk_) / OpenRouter (openrouter/free) backup support."
 }
