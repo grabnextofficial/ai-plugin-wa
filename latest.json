@@ -1,6 +1,6 @@
 {
   "id": "nvidia-ai-chatbot",
-  "version": "1.0.8",
-  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=6e902d5afab6c40113c2ca975ec0fad014e3db3747a972e9395916974f205c95",
-  "notes": "Added .setadmin / .unsetadmin solo control group lock and disabled learning on group chats"
+  "version": "1.0.9",
+  "url": "https://raw.githubusercontent.com/grabnextofficial/ai-plugin-wa/main/nvidia-ai-chatbot.zip#sha256=e5340381dee04cd92be1f920e092ff50b06f93bf18b9878d1a17d090d0369684",
+  "notes": "Fixed vision screenshot fallback + caption + 55s timeout, LastImage diagnostic in .status, and 1-time refund handover + auto-pause"
 }
